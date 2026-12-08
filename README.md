@@ -1,16 +1,16 @@
-# 🎉 Birthday Gift
+# Birthday Gift
 
 A simple, interactive web-based birthday greeting card featuring custom styling and background music.
 
 ---
 
-## 🚀 Demo
+## Demo
 
 View the live project on [GitHub Pages](https://raad001.github.io/Birthday_gift/)
 
 ---
 
-## 🛠️ Built With
+## Built With
 
 * **HTML5** – Page structure
 * **CSS3** – Layout, gradient styling, and animations
